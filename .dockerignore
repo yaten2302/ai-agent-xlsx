@@ -1,0 +1,4 @@
+bom.db
+data/
+*.xlsx
+__pycache__/
